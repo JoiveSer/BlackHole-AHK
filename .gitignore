@@ -1,0 +1,9 @@
+cache/
+screenshots/
+VerifyTZ_Report.txt
+Soak60m_Report.txt
+*.cso
+*.tmp
+*.particles.bin
+*.zip
+media/*.mp4

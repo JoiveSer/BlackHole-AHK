@@ -1,0 +1,1 @@
+﻿{"preset":"grazing","particleCount":100000,"bh1Pos":[20.0,0.0,2.0],"bh1Mass":12.0,"bh2Pos":[0,0,0],"bh2Mass":0.0,"starPos":[56,2,48],"starMass":0.0,"planetPos":[-12.0,0.0,-8.0],"planetVel":[0.65,0.0,2.15],"timeScale":1.0,"exposure":1.15,"bloomIntensity":0.52,"kerrSpin":0.25}
